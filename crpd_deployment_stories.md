@@ -12,7 +12,12 @@ Have you a cRPD deployment story to share? We are interested to hear from you an
  
 - [[cRPD on Apple Silicon|crpd_on_apple_silicon]]
 - [[cRPD on Dell S5212F-ON running OpenSwitch (OPX)|crpd_on_dell_s512_opx]]
-- [[Massive scale-out of meshed cRPD via docker-compose|massive_scaleout_crpd_docker_compose]]
 - [[cRPD on single-board computer Rock Pi X|crpd_on_rock_pi_x]]
 - [[cRPD on Raspberry PI|crpd_on_raspberry_pi]]
+
+### Git repos and Blog posts
+
+- [Massive scaleout Honeycomb cRPD Mesh with docker-compose](https://gitlab.com/mwiget/honeycomb-crpd-mesh)
+- [Build your own Junos Router with cRPD and LinuxKit](https://oswalt.dev/2020/03/building-your-own-junos-router-with-crpd-and-linuxkit/)
+- [cRPD Terraform lab on Stackpath](https://gitlab.com/mwiget/mycrpd-tf-lab)
 
