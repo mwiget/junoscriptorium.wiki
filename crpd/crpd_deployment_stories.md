@@ -10,9 +10,9 @@ cRPD has resulted in various lab notes, tweets and git repo's all over the place
 
 Have you a cRPD deployment story to share? We are interested to hear from you and very interested in your contributions.
  
-- [cRPD on Apple Silicon](/crpd/crpd_on_apple_silicon)
-- [cRPD on Dell S5212F-ON running OpenSwitch (OPX)](/crpd/crpd_on_dell_s512_opx)
-- [Massive scale-out of meshed cRPD via docker-compose](/crpd/massive_scaleout_crpd_docker_compose)
-- [cRPD on single-board computer Rock Pi X](/crpd/crpd_on_rock_pi_x)
-- [cRPD on Raspberry PI](/crpd/crpd_on_raspberry_pi)
+- [[cRPD on Apple Silicon|crpd_on_apple_silicon]]
+- [[cRPD on Dell S5212F-ON running OpenSwitch (OPX)|crpd_on_dell_s512_opx]]
+- [[Massive scale-out of meshed cRPD via docker-compose|massive_scaleout_crpd_docker_compose]]
+- [[cRPD on single-board computer Rock Pi X|crpd_on_rock_pi_x]]
+- [[cRPD on Raspberry PI|crpd_on_raspberry_pi]]
 
