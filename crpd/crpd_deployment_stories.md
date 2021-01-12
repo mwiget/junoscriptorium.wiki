@@ -1,0 +1,17 @@
+![Juniper cRPD: Containerized Routing for Cloud-Native Deployments](images/crpd.jpeg)
+
+# cRPD deployment stories
+
+On [Juniper TechLibary](https://www.juniper.net/documentation/product/en_US/crpd/) you can find anything 
+from Relesae Notes, Deployment and User Guides up to Support Resources. So why another place with 
+deployment stories? Well, the quest to try out obvious and less obvious use cases and platforms with 
+cRPD has resulted in various lab notes, tweets and git repo's all over the place. This wiki page is an attempt to consolidate such information, while adding a personal touch by describing the journey and how hurdles have been resolved. 
+
+Have you a cRPD deployment story to share? We are interested to hear from you and very interested in your contributions.
+ 
+- [cRPD on Apple Silicon](crpd_on_apple_silicon.md)
+- [cRPD on Dell S5212F-ON running OpenSwitch (OPX)](crpd_on_dell_s512_opx.md)
+- [Massive scale-out of meshed cRPD via docker-compose](massive_scaleout_crpd_docker_compose.md)
+- [cRPD on single-board computer Rock Pi X](crpd_on_rock_pi_x.md)
+- [cRPD on Raspberry PI](crpd_on_raspberry_pi.md)
+
