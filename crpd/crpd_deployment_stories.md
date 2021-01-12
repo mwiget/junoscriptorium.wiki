@@ -1,4 +1,5 @@
-![Juniper cRPD: Containerized Routing for Cloud-Native Deployments](images/crpd.jpeg)
+[[/crpd/images/crpd.jpeg]]
+Juniper cRPD: Containerized Routing for Cloud-Native Deployments
 
 # cRPD deployment stories
 
