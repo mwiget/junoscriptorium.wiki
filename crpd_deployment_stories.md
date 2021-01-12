@@ -1,7 +1,7 @@
 [[/crpd/images/crpd.jpeg]]
 Juniper cRPD: Containerized Routing for Cloud-Native Deployments
 
-# cRPD deployment stories
+# cRPD Deployment Stories
 
 On [Juniper TechLibary](https://www.juniper.net/documentation/product/en_US/crpd/) you can find anything 
 from Relesae Notes, Deployment and User Guides up to Support Resources. So why another place with 
